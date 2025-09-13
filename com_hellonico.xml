@@ -1,0 +1,27 @@
+<extension type="component" method="upgrade">
+  <name>NicolauRoca_Joomla_Admin_and_Frontend_HelloWorld</name>
+  <creationDate>2025-09-10</creationDate>
+  <author>Nico</author>
+  <version>1.0.0</version>
+  <description>Build a Joomla 5 “Hello World” Admin + Frontend Component (from scratch) — namespace path=src</description>
+  <element>com_hellonico</element>
+  <license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+  <namespace path="src">Nico\Component\Hellonico</namespace>
+  <updateservers>
+    <server type="extension" priority="1" name="NicolauRoca.dev - Updates">https://nicolauroca.dev/downloads/joomla/NicolauRoca_Joomla_Admin_and_Frontend_HelloWorld.xml</server>
+  </updateservers>
+  <administration>
+    <menu>Hellonico</menu>
+    <files folder="admin">
+      <folder>services</folder>
+      <folder>src</folder>
+      <folder>tmpl</folder>
+      <folder>language</folder>
+    </files>
+  </administration>
+  <files folder="site">
+    <folder>src</folder>
+    <folder>tmpl</folder>
+    <folder>language</folder>
+  </files>
+</extension>
